@@ -1,0 +1,21 @@
+Large Language Models (LLMs) are AI systems trained on massive datasets to generate human-like text.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval techniques with language models. A retriever searches external documents for relevant information, and the retrieved context is provided to the LLM before generating a response.
+
+RAG systems improve factual accuracy and reduce hallucinations because the model uses external knowledge sources instead of relying only on training data.
+
+Common components of a RAG pipeline include:
+- document loaders
+- chunking
+- embeddings
+- vector databases
+- retrieval systems
+- prompt augmentation
+
+Popular vector databases include FAISS and ChromaDB.
+
+RAG is commonly used for:
+- enterprise search
+- customer support chatbots
+- educational assistants
+- document question answering
